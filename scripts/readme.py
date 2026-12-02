@@ -2,7 +2,16 @@ import re
 import os
 from os.path import join
 
-LANG = {"python": "py", "rust": "rs", "c": "c", "go": "go", "typescript": "ts", "c-sharp": "cs", "ruby": "rb"}
+LANG = {
+    "python": "py",
+    "rust": "rs",
+    "c": "c",
+    "go": "go",
+    "typescript": "ts",
+    "c-sharp": "cs",
+    "ruby": "rb",
+    "ocaml": "ml",
+}
 BASE_DIRS = sorted([f for f in os.listdir(".") if f.isnumeric()], reverse=True)
 BASE_URL = "https://github.com/Zonotora/adventofcode/blob/main/"
 
@@ -23,7 +32,11 @@ for year in BASE_DIRS:
         for key in LANG:
             path = join(year, key)
             if os.path.exists(path):
-                files = [f for f in os.listdir(path) if re.match(r".*\d.*", f) and "swp" not in f and "test" not in f]
+                files = [
+                    f
+                    for f in os.listdir(path)
+                    if re.match(r".*\d.*", f) and "swp" not in f and "test" not in f
+                ]
                 f_exists = False
                 for f in files:
                     if day in f:
@@ -43,7 +56,11 @@ for year in BASE_DIRS:
         path = join(year, key)
         if os.path.exists(path):
             day = sorted(
-                [f for f in os.listdir(path) if re.match(r".*\d.*", f) and "swp" not in f and "test" not in f]
+                [
+                    f
+                    for f in os.listdir(path)
+                    if re.match(r".*\d.*", f) and "swp" not in f and "test" not in f
+                ]
             )
             for d in day:
                 url = join(BASE_URL, year, key, d)
