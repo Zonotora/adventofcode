@@ -1,5 +1,13 @@
 # adventofcode
 
+## 2026
+
+| | py | rs | c | go | ts | cs | rb |
+| - | - | - | - | - | - | - | - |
+| 01 | [✓][2026-python-01] | | | | | | |
+
+[2026-python-01]: https://github.com/Zonotora/adventofcode/blob/main/2026/python/01.py
+
 ## 2025
 
 | | py | rs | c | go | ts | cs | rb |
@@ -11,6 +19,11 @@
 | 05 | [✓][2025-python-05] | | | | | | |
 | 06 | [✓][2025-python-06] | | | | | | |
 | 07 | [✓][2025-python-07] | | | | | | |
+| 08 | [✓][2025-python-08] | | | | | | |
+| 09 | [✓][2025-python-09] | | | | | | |
+| 10 | [✓][2025-python-10] | | | | | | |
+| 11 | [✓][2025-python-11] | | | | | | |
+| 12 | [✓][2025-python-12] | | | | | | |
 
 [2025-python-01]: https://github.com/Zonotora/adventofcode/blob/main/2025/python/01.py
 [2025-python-02]: https://github.com/Zonotora/adventofcode/blob/main/2025/python/02.py
@@ -19,6 +32,11 @@
 [2025-python-05]: https://github.com/Zonotora/adventofcode/blob/main/2025/python/05.py
 [2025-python-06]: https://github.com/Zonotora/adventofcode/blob/main/2025/python/06.py
 [2025-python-07]: https://github.com/Zonotora/adventofcode/blob/main/2025/python/07.py
+[2025-python-08]: https://github.com/Zonotora/adventofcode/blob/main/2025/python/08.py
+[2025-python-09]: https://github.com/Zonotora/adventofcode/blob/main/2025/python/09.py
+[2025-python-10]: https://github.com/Zonotora/adventofcode/blob/main/2025/python/10.py
+[2025-python-11]: https://github.com/Zonotora/adventofcode/blob/main/2025/python/11.py
+[2025-python-12]: https://github.com/Zonotora/adventofcode/blob/main/2025/python/12.py
 
 ## 2024
 
@@ -254,6 +272,7 @@
 [2020-rust-18]: https://github.com/Zonotora/adventofcode/blob/main/2020/rust/day18.rs
 [2020-rust-22]: https://github.com/Zonotora/adventofcode/blob/main/2020/rust/day22.rs
 [2020-rust-25]: https://github.com/Zonotora/adventofcode/blob/main/2020/rust/day25.rs
+[2020-typescript-01]: https://github.com/Zonotora/adventofcode/blob/main/2020/typescript/01.js
 [2020-typescript-01]: https://github.com/Zonotora/adventofcode/blob/main/2020/typescript/01.ts
 [2020-c-sharp-01]: https://github.com/Zonotora/adventofcode/blob/main/2020/c-sharp/Day01.cs
 
