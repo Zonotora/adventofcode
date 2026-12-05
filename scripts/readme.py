@@ -11,6 +11,7 @@ LANG = {
     "c-sharp": "cs",
     "ruby": "rb",
     "ocaml": "ml",
+    "zig": "zig",
 }
 BASE_DIRS = sorted([f for f in os.listdir(".") if f.isnumeric()], reverse=True)
 BASE_URL = "https://github.com/Zonotora/adventofcode/blob/main/"
