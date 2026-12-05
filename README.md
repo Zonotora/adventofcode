@@ -7,10 +7,14 @@
 | 01 | [✓][2026-python-01] | | | | | | | [✓][2026-ocaml-01] | |
 | 02 | [✓][2026-python-02] | | | | | | | | |
 | 03 | [✓][2026-python-03] | | | | | | | | [✓][2026-zig-03] |
+| 04 | [✓][2026-python-04] | | | | | | | | |
+| 05 | [✓][2026-python-05] | | | | | | | | |
 
 [2026-python-01]: https://github.com/Zonotora/adventofcode/blob/main/2026/python/01.py
 [2026-python-02]: https://github.com/Zonotora/adventofcode/blob/main/2026/python/02.py
 [2026-python-03]: https://github.com/Zonotora/adventofcode/blob/main/2026/python/03.py
+[2026-python-04]: https://github.com/Zonotora/adventofcode/blob/main/2026/python/04.py
+[2026-python-05]: https://github.com/Zonotora/adventofcode/blob/main/2026/python/05.py
 [2026-ocaml-01]: https://github.com/Zonotora/adventofcode/blob/main/2026/ocaml/01.ml
 [2026-zig-03]: https://github.com/Zonotora/adventofcode/blob/main/2026/zig/03.zig
 
