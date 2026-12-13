@@ -5,19 +5,16 @@ text = open("../input/08").read().strip()
 seed = text.split()[1]
 [start, length] = [int(x) for x in re.findall(r"\d+", text)]
 
-extra = 0
 extra = 100000000000000
 
 start1 = start
 start += extra
 
-d = {}
 i = 0
 s = len(seed)
 n = start + length
 while s < n:
-    d[s] = (s, s + length)
-    s += i
+    s += i + 1
     i += 1
 
 l = i + i + 1
