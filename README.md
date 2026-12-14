@@ -294,6 +294,7 @@
 [2020-rust-18]: https://github.com/Zonotora/adventofcode/blob/main/2020/rust/day18.rs
 [2020-rust-22]: https://github.com/Zonotora/adventofcode/blob/main/2020/rust/day22.rs
 [2020-rust-25]: https://github.com/Zonotora/adventofcode/blob/main/2020/rust/day25.rs
+[2020-typescript-01]: https://github.com/Zonotora/adventofcode/blob/main/2020/typescript/01.js
 [2020-typescript-01]: https://github.com/Zonotora/adventofcode/blob/main/2020/typescript/01.ts
 [2020-c-sharp-01]: https://github.com/Zonotora/adventofcode/blob/main/2020/c-sharp/Day01.cs
 

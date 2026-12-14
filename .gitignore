@@ -1,5 +1,7 @@
 SESSION
 
+.zig-cache
+
 **/target/**
 **/template.rs
 **/input/test
